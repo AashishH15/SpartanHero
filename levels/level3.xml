@@ -1,0 +1,404 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<level size="1304,900">
+    <audio>
+        <sound name="BACK" audio="fight-song/5-minutes-of-silence.mp3" />
+        <sound name="A2" audio="piano/A2.wav" />
+        <sound name="A3" audio="piano/A3.wav" />
+        <sound name="A4" audio="piano/A4.wav" />
+        <sound name="B2" audio="piano/B2.wav" />
+        <sound name="B3" audio="piano/B3.wav" />
+        <sound name="Bb2" audio="piano/Bb2.wav" />
+        <sound name="Bb3" audio="piano/Bb3.wav" />
+        <sound name="Bb4" audio="piano/Bb4.wav" />
+        <sound name="C3" audio="piano/C3.wav" />
+        <sound name="C4" audio="piano/C4.wav" />
+        <sound name="C5" audio="piano/C5.wav" />
+        <sound name="D3" audio="piano/D3.wav" />
+        <sound name="D4" audio="piano/D4.wav" />
+        <sound name="D5" audio="piano/D5.wav" />
+        <sound name="E3" audio="piano/E3.wav" />
+        <sound name="E4" audio="piano/E4.wav" />
+        <sound name="Eb3" audio="piano/Eb3.wav" />
+        <sound name="Eb4" audio="piano/Eb4.wav" />
+        <sound name="Eb5" audio="piano/Eb5.wav" />
+        <sound name="F2" audio="piano/F2.wav" />
+        <sound name="F3" audio="piano/F3.wav" />
+        <sound name="F4" audio="piano/F4.wav" />
+        <sound name="F5" audio="piano/F5.wav" />
+        <sound name="G2" audio="piano/G2.wav" />
+        <sound name="G3" audio="piano/G3.wav" />
+        <sound name="G4" audio="piano/G4.wav" />
+        <sound name="Gb2" audio="piano/Gb2.wav" />
+        <sound name="Gb3" audio="piano/Gb3.wav" />
+        <sound name="Gb4" audio="piano/Gb4.wav" />
+    </audio>
+    <declarations>
+        <image id="i600" size="1304,900" image="Aquarium.png" />
+        <image id="i601" size="344,344" image="MSUPiano.png" />
+        <image id="i603" size="215,356" image="hammm.png" />
+        <image id="i604" size="750,250" image="USA.png" />
+        <image id="i605" size="160,160" image="scull.png" />
+        <image id="i606" size="160,160" image="trashcan.png" />
+        <image id="i607" size="160,160" image="chest5.png" />
+        <sound-board id="i622" size="726,545" size-beats="4" top-width="300" image="sound-board.png" cover="sound-board-cover.png" />
+        <score-board id="i871" size="200,136" image="score-board.png" />
+        <meter id="i921" size="200,136" image="meter-back.png" needle="meter-needle.png" cover="meter-cover.png" />
+        <note id="t1" track="1" image="shark-image.png" size="60,60" tolerance="0.5" />
+        <note id="t2" track="2" image="nemo.png" size="60,60" tolerance="0.5" />
+        <note id="t3" track="3" image="magikarp.png" size="60,60" tolerance="0.5" />
+        <note id="t4" track="4" image="dovahfin.png" size="60,60" tolerance="0.5" />
+        <note id="t7" track="7" image="goldeen.png" size="60,60" tolerance="0.5" />
+        <note id="t8" track="8" image="gus.png" size="60,60" tolerance="0.5" />
+        <note id="t9" track="9" image="stinky.png" size="60,60" tolerance="0.5" />
+        <note id="t10" track="10" image="320.png" size="60,60" tolerance="0.5" />
+    </declarations>
+    <items>
+        <image id="i600" p="652,450"/>
+        <image id="i603" p="215,650"/>
+        <image id="i601" p="1100,550"/>
+        <image id="i604" p="652,100"/>
+        <image id="i605" p="652,820"/>
+        <image id="i606" p="852,820"/>
+        <image id="i607" p="452,820"/>
+
+        <sound-board id="i622" p="652,465">
+            <track track="1" key-image="key-a.png" key-size="88,66" key="A" />
+            <track track="2" key-image="key-s.png" key-size="88,66" key="S" />
+            <track track="3" key-image="key-d.png" key-size="88,66" key="D" />
+            <track track="4" key-image="key-f.png" key-size="88,66" key="F" />
+            <track track="7" key-image="key-j.png" key-size="88,66" key="J" />
+            <track track="8" key-image="key-k.png" key-size="88,66" key="K" />
+            <track track="9" key-image="key-l.png" key-size="88,66" key="L" />
+            <track track="10" key-image="key-semi.png" key-size="88,66" key=";" />
+        </sound-board>
+        <score-board id="i871" p="270,363" />
+        <meter id="i921" p="1027,362" />
+    </items>
+    <music beats-per-minute="75" beats-per-measure="4" measures="13" backing="BACK">
+        <note id="t10" sound="F4" measure="1" beat="1.0" duration="0.25" />
+        <note id="t4" sound="F3" measure="1" beat="1.0" duration="0.25" />
+        <note id="t9" sound="D4" measure="1" beat="1.5" duration="0.0" />
+        <note id="t3" sound="D3" measure="1" beat="1.5" duration="0.0" />
+        <note id="t8" sound="Bb3" measure="1" beat="1.5" duration="0.25" />
+        <note id="t9" sound="D4" measure="1" beat="2.0" duration="0.25" />
+        <note id="t8" sound="Bb3" measure="1" beat="2.0" duration="0.25" />
+        <note id="t4" sound="F3" measure="1" beat="2.0" duration="0.25" />
+        <note id="t10" sound="F4" measure="1" beat="2.5" duration="0.25" />
+        <note id="t7" sound="A3" measure="1" beat="2.5" duration="0.25" />
+        <note id="t2" sound="F3" measure="1" beat="2.5" duration="0.25" />
+        <note id="t7" sound="C4" measure="1" beat="2.5" duration="0.25" />
+        <note id="t9" sound="Bb4" measure="1" beat="3.0" duration="0.25" />
+        <note id="t3" sound="G3" measure="1" beat="3.0" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="1" beat="3.0" duration="0.25" />
+        <note id="t8" sound="D4" measure="1" beat="3.0" duration="0.25" />
+        <note id="t10" sound="D5" measure="1" beat="4.0" duration="0.25" />
+        <note id="t7" sound="D4" measure="1" beat="4.0" duration="0.25" />
+        <note id="t8" sound="Gb4" measure="1" beat="4.0" duration="0.25" />
+        <note id="t3" sound="A3" measure="1" beat="4.0" duration="0.25" />
+        <note id="t10" sound="C5" measure="1" beat="4.5" duration="0.0" />
+        <note id="t9" sound="Bb4" measure="1" beat="4.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="1" beat="4.5" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="1" beat="4.5" duration="0.25" />
+        <note id="t4" sound="G3" measure="1" beat="4.5" duration="0.25" />
+        <note id="t9" sound="D4" measure="2" beat="1.0" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="2" beat="1.0" duration="0.25" />
+        <note id="t4" sound="G3" measure="2" beat="1.0" duration="0.25" />
+        <note id="t10" sound="E4" measure="2" beat="1.5" duration="0.25" />
+        <note id="t2" sound="C3" measure="2" beat="1.5" duration="0.25" />
+        <note id="t8" sound="C4" measure="2" beat="1.5" duration="0.25" />
+        <note id="t4" sound="G3" measure="2" beat="1.5" duration="0.25" />
+        <note id="t3" sound="E3" measure="2" beat="1.5" duration="0.25" />
+        <note id="t10" sound="F4" measure="2" beat="2.0" duration="0.25" />
+        <note id="t9" sound="C4" measure="2" beat="2.0" duration="0.25" />
+        <note id="t8" sound="A3" measure="2" beat="2.0" duration="0.25" />
+        <note id="t7" sound="F3" measure="2" beat="2.0" duration="0.25" />
+        <note id="t10" sound="F4" measure="2" beat="3.0" duration="0.25" />
+        <note id="t9" sound="C4" measure="2" beat="3.0" duration="0.25" />
+        <note id="t8" sound="A3" measure="2" beat="3.0" duration="0.25" />
+        <note id="t4" sound="Eb3" measure="2" beat="3.0" duration="0.25" />
+        <note id="t8" sound="F4" measure="2" beat="3.25" duration="0.25" />
+        <note id="t10" sound="D5" measure="2" beat="3.5" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="2" beat="3.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="2" beat="3.5" duration="0.25" />
+        <note id="t3" sound="F3" measure="2" beat="3.5" duration="0.25" />
+        <note id="t9" sound="C5" measure="2" beat="4.25" duration="0.25" />
+        <note id="t2" sound="C3" measure="2" beat="4.25" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="2" beat="4.5" duration="0.25" />
+        <note id="t1" sound="D3" measure="2" beat="4.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="2" beat="4.5" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="2" beat="4.5" duration="0.25" />
+        <note id="t3" sound="F3" measure="2" beat="4.5" duration="0.25" />
+        <note id="t2" sound="Eb3" measure="2" beat="4.75" duration="0.25" />
+        <note id="t9" sound="A4" measure="3" beat="1.0" duration="0.25" />
+        <note id="t3" sound="F3" measure="3" beat="1.0" duration="0.25" />
+        <note id="t8" sound="F4" measure="3" beat="1.0" duration="0.25" />
+        <note id="t7" sound="C4" measure="3" beat="1.0" duration="0.25" />
+        <note id="t3" sound="A3" measure="3" beat="1.0" duration="0.25" />
+        <note id="t9" sound="G4" measure="3" beat="2.0" duration="0.25" />
+        <note id="t1" sound="Eb3" measure="3" beat="2.0" duration="0.25" />
+        <note id="t8" sound="Eb4" measure="3" beat="2.0" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="3" beat="2.0" duration="0.25" />
+        <note id="t2" sound="G3" measure="3" beat="2.0" duration="0.25" />
+        <note id="t10" sound="A4" measure="3" beat="2.5" duration="0.0" />
+        <note id="t10" sound="Bb4" measure="3" beat="2.5" duration="0.25" />
+        <note id="t8" sound="D4" measure="3" beat="2.5" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="3" beat="2.5" duration="0.25" />
+        <note id="t4" sound="F3" measure="3" beat="2.5" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="3" beat="3.0" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="3" beat="3.0" duration="0.25" />
+        <note id="t9" sound="F4" measure="3" beat="3.5" duration="0.25" />
+        <note id="t4" sound="F3" measure="3" beat="3.5" duration="0.25" />
+        <note id="t8" sound="D4" measure="3" beat="4.0" duration="0.25" />
+        <note id="t3" sound="D3" measure="3" beat="4.0" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="3" beat="4.5" duration="0.25" />
+        <note id="t9" sound="F4" measure="4" beat="1.0" duration="0.25" />
+        <note id="t4" sound="F3" measure="4" beat="1.0" duration="0.25" />
+        <note id="t8" sound="D4" measure="4" beat="1.5" duration="0.0" />
+        <note id="t3" sound="D3" measure="4" beat="1.5" duration="0.0" />
+        <note id="t7" sound="Bb3" measure="4" beat="1.5" duration="0.25" />
+        <note id="t8" sound="D4" measure="4" beat="2.0" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="4" beat="2.0" duration="0.25" />
+        <note id="t4" sound="F3" measure="4" beat="2.0" duration="0.25" />
+        <note id="t9" sound="F4" measure="4" beat="2.5" duration="0.25" />
+        <note id="t4" sound="A3" measure="4" beat="2.5" duration="0.25" />
+        <note id="t2" sound="F3" measure="4" beat="2.5" duration="0.25" />
+        <note id="t8" sound="C4" measure="4" beat="2.5" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="4" beat="3.0" duration="0.25" />
+        <note id="t3" sound="G3" measure="4" beat="3.0" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="4" beat="3.0" duration="0.25" />
+        <note id="t9" sound="D4" measure="4" beat="3.0" duration="0.25" />
+        <note id="t10" sound="D5" measure="4" beat="4.0" duration="0.25" />
+        <note id="t4" sound="D4" measure="4" beat="4.0" duration="0.25" />
+        <note id="t7" sound="Gb4" measure="4" beat="4.0" duration="0.25" />
+        <note id="t3" sound="A3" measure="4" beat="4.0" duration="0.25" />
+        <note id="t9" sound="C5" measure="4" beat="4.5" duration="0.0" />
+        <note id="t8" sound="Bb4" measure="4" beat="4.5" duration="0.25" />
+        <note id="t9" sound="D4" measure="4" beat="4.5" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="4" beat="4.5" duration="0.25" />
+        <note id="t4" sound="G3" measure="4" beat="4.5" duration="0.25" />
+        <note id="t9" sound="D4" measure="5" beat="1.0" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="5" beat="1.0" duration="0.25" />
+        <note id="t4" sound="G3" measure="5" beat="1.0" duration="0.25" />
+        <note id="t10" sound="E4" measure="5" beat="1.5" duration="0.25" />
+        <note id="t2" sound="C3" measure="5" beat="1.5" duration="0.25" />
+        <note id="t8" sound="C4" measure="5" beat="1.5" duration="0.25" />
+        <note id="t4" sound="G3" measure="5" beat="1.5" duration="0.25" />
+        <note id="t3" sound="E3" measure="5" beat="1.5" duration="0.25" />
+        <note id="t10" sound="F4" measure="5" beat="2.0" duration="0.25" />
+        <note id="t9" sound="C4" measure="5" beat="2.0" duration="0.25" />
+        <note id="t8" sound="A3" measure="5" beat="2.0" duration="0.25" />
+        <note id="t7" sound="F3" measure="5" beat="2.0" duration="0.25" />
+        <note id="t10" sound="F4" measure="5" beat="3.0" duration="0.25" />
+        <note id="t9" sound="C4" measure="5" beat="3.0" duration="0.25" />
+        <note id="t8" sound="A3" measure="5" beat="3.0" duration="0.25" />
+        <note id="t4" sound="Eb3" measure="5" beat="3.0" duration="0.25" />
+        <note id="t8" sound="F4" measure="5" beat="3.25" duration="0.25" />
+        <note id="t10" sound="D5" measure="5" beat="3.5" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="5" beat="3.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="5" beat="3.5" duration="0.25" />
+        <note id="t3" sound="F3" measure="5" beat="3.5" duration="0.25" />
+        <note id="t9" sound="C5" measure="5" beat="4.25" duration="0.25" />
+        <note id="t2" sound="C3" measure="5" beat="4.25" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="5" beat="4.5" duration="0.25" />
+        <note id="t1" sound="D3" measure="5" beat="4.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="5" beat="4.5" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="5" beat="4.5" duration="0.25" />
+        <note id="t3" sound="F3" measure="5" beat="4.5" duration="0.25" />
+        <note id="t2" sound="Eb3" measure="5" beat="4.75" duration="0.25" />
+        <note id="t9" sound="A4" measure="6" beat="1.0" duration="0.25" />
+        <note id="t3" sound="F3" measure="6" beat="1.0" duration="0.25" />
+        <note id="t8" sound="F4" measure="6" beat="1.0" duration="0.25" />
+        <note id="t7" sound="C4" measure="6" beat="1.0" duration="0.25" />
+        <note id="t3" sound="A3" measure="6" beat="1.0" duration="0.25" />
+        <note id="t9" sound="G4" measure="6" beat="2.0" duration="0.25" />
+        <note id="t1" sound="Eb3" measure="6" beat="2.0" duration="0.25" />
+        <note id="t8" sound="Eb4" measure="6" beat="2.0" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="6" beat="2.0" duration="0.25" />
+        <note id="t2" sound="G3" measure="6" beat="2.0" duration="0.25" />
+        <note id="t10" sound="A4" measure="6" beat="2.5" duration="0.0" />
+        <note id="t9" sound="Bb4" measure="6" beat="2.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="6" beat="2.5" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="6" beat="2.5" duration="0.25" />
+        <note id="t3" sound="F3" measure="6" beat="2.5" duration="0.25" />
+        <note id="t9" sound="Bb4" measure="6" beat="3.0" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="6" beat="3.0" duration="0.25" />
+        <note id="t8" sound="F4" measure="6" beat="3.5" duration="0.25" />
+        <note id="t3" sound="F3" measure="6" beat="3.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="6" beat="4.0" duration="0.25" />
+        <note id="t2" sound="D3" measure="6" beat="4.0" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="6" beat="4.5" duration="0.25" />
+        <note id="t10" sound="D5" measure="7" beat="1.0" duration="0.25" />
+        <note id="t4" sound="Bb4" measure="7" beat="1.0" duration="0.25" />
+        <note id="t8" sound="D5" measure="7" beat="1.5" duration="0.25" />
+        <note id="t4" sound="Bb4" measure="7" beat="1.5" duration="0.25" />
+        <note id="t9" sound="Eb5" measure="7" beat="2.0" duration="0.25" />
+        <note id="t7" sound="C5" measure="7" beat="2.0" duration="0.25" />
+        <note id="t10" sound="F5" measure="7" beat="2.5" duration="0.25" />
+        <note id="t8" sound="D5" measure="7" beat="2.5" duration="0.25" />
+        <note id="t4" sound="Bb4" measure="7" beat="2.5" duration="0.25" />
+        <note id="t10" sound="F5" measure="7" beat="3.0" duration="0.25" />
+        <note id="t8" sound="D5" measure="7" beat="3.0" duration="0.25" />
+        <note id="t3" sound="F4" measure="7" beat="3.0" duration="0.25" />
+        <note id="t2" sound="D4" measure="7" beat="3.5" duration="0.25" />
+        <note id="t10" sound="Eb5" measure="7" beat="4.0" duration="0.25" />
+        <note id="t8" sound="C5" measure="7" beat="4.0" duration="0.25" />
+        <note id="t3" sound="Bb3" measure="7" beat="4.0" duration="0.25" />
+        <note id="t9" sound="D5" measure="7" beat="4.25" duration="0.25" />
+        <note id="t7" sound="Bb4" measure="7" beat="4.25" duration="0.25" />
+        <note id="t8" sound="C5" measure="7" beat="4.5" duration="0.25" />
+        <note id="t4" sound="A4" measure="7" beat="4.5" duration="0.25" />
+        <note id="t2" sound="F3" measure="7" beat="4.5" duration="0.25" />
+        <note id="t9" sound="D5" measure="8" beat="1.0" duration="0.25" />
+        <note id="t7" sound="Bb4" measure="8" beat="1.0" duration="0.25" />
+        <note id="t10" sound="Eb5" measure="8" beat="1.5" duration="0.25" />
+        <note id="t8" sound="C5" measure="8" beat="1.5" duration="0.25" />
+        <note id="t4" sound="F3" measure="8" beat="1.5" duration="0.25" />
+        <note id="t10" sound="Eb5" measure="8" beat="2.0" duration="0.25" />
+        <note id="t8" sound="C5" measure="8" beat="2.0" duration="0.25" />
+        <note id="t4" sound="F3" measure="8" beat="2.0" duration="0.25" />
+        <note id="t10" sound="Eb5" measure="8" beat="3.0" duration="0.25" />
+        <note id="t8" sound="C5" measure="8" beat="3.0" duration="0.25" />
+        <note id="t9" sound="D5" measure="8" beat="3.5" duration="0.25" />
+        <note id="t7" sound="Bb4" measure="8" beat="3.5" duration="0.25" />
+        <note id="t10" sound="C5" measure="8" beat="4.25" duration="0.25" />
+        <note id="t1" sound="C3" measure="8" beat="4.25" duration="0.25" />
+        <note id="t7" sound="F4" measure="8" beat="4.25" duration="0.25" />
+        <note id="t9" sound="Bb4" measure="8" beat="4.5" duration="0.25" />
+        <note id="t2" sound="D3" measure="8" beat="4.5" duration="0.25" />
+        <note id="t4" sound="D4" measure="8" beat="4.5" duration="0.25" />
+        <note id="t7" sound="F4" measure="8" beat="4.5" duration="0.25" />
+        <note id="t3" sound="Eb3" measure="8" beat="4.75" duration="0.25" />
+        <note id="t8" sound="A4" measure="9" beat="1.0" duration="0.25" />
+        <note id="t2" sound="F3" measure="9" beat="1.0" duration="0.25" />
+        <note id="t9" sound="F4" measure="9" beat="1.0" duration="0.25" />
+        <note id="t7" sound="C4" measure="9" beat="1.0" duration="0.25" />
+        <note id="t3" sound="A3" measure="9" beat="1.0" duration="0.25" />
+        <note id="t10" sound="G4" measure="9" beat="2.0" duration="0.25" />
+        <note id="t1" sound="Eb3" measure="9" beat="2.0" duration="0.25" />
+        <note id="t8" sound="Eb4" measure="9" beat="2.0" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="9" beat="2.0" duration="0.25" />
+        <note id="t9" sound="A4" measure="9" beat="2.25" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="9" beat="2.5" duration="0.25" />
+        <note id="t2" sound="D3" measure="9" beat="2.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="9" beat="2.5" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="9" beat="2.5" duration="0.25" />
+        <note id="t8" sound="F4" measure="9" beat="2.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="9" beat="3.0" duration="0.25" />
+        <note id="t2" sound="D3" measure="9" beat="3.0" duration="0.25" />
+        <note id="t3" sound="G3" measure="9" beat="3.0" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="9" beat="3.0" duration="0.25" />
+        <note id="t9" sound="E4" measure="9" beat="3.5" duration="0.25" />
+        <note id="t2" sound="C3" measure="9" beat="3.5" duration="0.25" />
+        <note id="t7" sound="Bb3" measure="9" beat="3.5" duration="0.25" />
+        <note id="t3" sound="G3" measure="9" beat="3.5" duration="0.25" />
+        <note id="t10" sound="F4" measure="9" beat="4.0" duration="0.25" />
+        <note id="t8" sound="C4" measure="9" beat="4.0" duration="0.25" />
+        <note id="t4" sound="A3" measure="9" beat="4.0" duration="0.25" />
+        <note id="t7" sound="F3" measure="9" beat="4.5" duration="0.25" />
+        <note id="t4" sound="Eb3" measure="9" beat="4.75" duration="0.25" />
+        <note id="t3" sound="D3" measure="10" beat="1.0" duration="0.25" />
+        <note id="t10" sound="F4" measure="10" beat="1.0" duration="0.25" />
+        <note id="t9" sound="Eb4" measure="10" beat="1.0" duration="0.25" />
+        <note id="t8" sound="A3" measure="10" beat="1.0" duration="0.25" />
+        <note id="t2" sound="C3" measure="10" beat="1.25" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="10" beat="1.5" duration="0.25" />
+        <note id="t8" sound="F4" measure="10" beat="1.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="10" beat="1.5" duration="0.25" />
+        <note id="t3" sound="Bb3" measure="10" beat="1.5" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="10" beat="2.0" duration="0.25" />
+        <note id="t1" sound="C3" measure="10" beat="2.0" duration="0.25" />
+        <note id="t8" sound="F4" measure="10" beat="2.0" duration="0.25" />
+        <note id="t7" sound="D4" measure="10" beat="2.0" duration="0.25" />
+        <note id="t4" sound="C4" measure="10" beat="2.0" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="10" beat="2.5" duration="0.25" />
+        <note id="t2" sound="D3" measure="10" beat="2.5" duration="0.25" />
+        <note id="t8" sound="F4" measure="10" beat="2.5" duration="0.25" />
+        <note id="t7" sound="D4" measure="10" beat="2.5" duration="0.25" />
+        <note id="t3" sound="Bb3" measure="10" beat="2.5" duration="0.25" />
+        <note id="t9" sound="A4" measure="10" beat="2.75" duration="0.25" />
+        <note id="t10" sound="G4" measure="10" beat="3.0" duration="0.25" />
+        <note id="t1" sound="Eb3" measure="10" beat="3.0" duration="0.25" />
+        <note id="t8" sound="Eb4" measure="10" beat="3.0" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="10" beat="3.0" duration="0.25" />
+        <note id="t10" sound="G4" measure="10" beat="3.5" duration="0.25" />
+        <note id="t3" sound="G3" measure="10" beat="3.5" duration="0.25" />
+        <note id="t8" sound="Eb4" measure="10" beat="3.5" duration="0.25" />
+        <note id="t4" sound="Bb3" measure="10" beat="3.5" duration="0.25" />
+        <note id="t2" sound="F3" measure="10" beat="3.75" duration="0.25" />
+        <note id="t10" sound="G4" measure="10" beat="4.0" duration="0.25" />
+        <note id="t1" sound="Eb3" measure="10" beat="4.0" duration="0.25" />
+        <note id="t9" sound="F4" measure="10" beat="4.0" duration="0.25" />
+        <note id="t7" sound="D4" measure="10" beat="4.0" duration="0.25" />
+        <note id="t4" sound="B3" measure="10" beat="4.0" duration="0.25" />
+        <note id="t3" sound="D3" measure="10" beat="4.25" duration="0.25" />
+        <note id="t9" sound="C5" measure="10" beat="4.5" duration="0.25" />
+        <note id="t2" sound="C3" measure="10" beat="4.5" duration="0.25" />
+        <note id="t8" sound="G4" measure="10" beat="4.5" duration="0.25" />
+        <note id="t7" sound="Eb4" measure="10" beat="4.5" duration="0.25" />
+        <note id="t10" sound="Eb5" measure="11" beat="1.0" duration="0.25" />
+        <note id="t1" sound="C3" measure="11" beat="1.0" duration="0.25" />
+        <note id="t7" sound="G4" measure="11" beat="1.0" duration="0.25" />
+        <note id="t4" sound="Eb4" measure="11" beat="1.0" duration="0.25" />
+        <note id="t10" sound="D5" measure="11" beat="1.25" duration="0.25" />
+        <note id="t2" sound="D3" measure="11" beat="1.25" duration="0.25" />
+        <note id="t9" sound="C5" measure="11" beat="1.5" duration="0.25" />
+        <note id="t3" sound="Eb3" measure="11" beat="1.5" duration="0.25" />
+        <note id="t7" sound="G4" measure="11" beat="1.5" duration="0.25" />
+        <note id="t4" sound="Eb4" measure="11" beat="1.5" duration="0.25" />
+        <note id="t8" sound="Bb4" measure="11" beat="1.75" duration="0.25" />
+        <note id="t2" sound="E3" measure="11" beat="1.75" duration="0.25" />
+        <note id="t10" sound="Bb4" measure="11" beat="2.0" duration="0.25" />
+        <note id="t3" sound="F3" measure="11" beat="2.0" duration="0.25" />
+        <note id="t4" sound="C4" measure="11" beat="2.0" duration="0.25" />
+        <note id="t8" sound="F4" measure="11" beat="2.0" duration="0.25" />
+        <note id="t9" sound="A4" measure="11" beat="2.5" duration="0.25" />
+        <note id="t8" sound="F4" measure="11" beat="2.5" duration="0.25" />
+        <note id="t4" sound="C4" measure="11" beat="2.5" duration="0.25" />
+        <note id="t8" sound="F4" measure="11" beat="3.5" duration="0.25" />
+        <note id="t3" sound="F3" measure="11" beat="3.5" duration="0.25" />
+        <note id="t7" sound="Eb4" measure="11" beat="3.5" duration="0.25" />
+        <note id="t3" sound="A3" measure="11" beat="3.5" duration="0.25" />
+        <note id="t8" sound="F4" measure="11" beat="3.75" duration="0.25" />
+        <note id="t2" sound="Eb3" measure="11" beat="3.75" duration="0.25" />
+        <note id="t3" sound="A3" measure="11" beat="3.75" duration="0.25" />
+        <note id="t7" sound="Eb4" measure="11" beat="3.75" duration="0.25" />
+        <note id="t9" sound="Bb4" measure="11" beat="4.0" duration="0.25" />
+        <note id="t1" sound="D3" measure="11" beat="4.0" duration="0.25" />
+        <note id="t8" sound="F4" measure="11" beat="4.0" duration="0.25" />
+        <note id="t4" sound="D4" measure="11" beat="4.0" duration="0.25" />
+        <note id="t10" sound="C5" measure="11" beat="4.75" duration="0.25" />
+        <note id="t8" sound="D5" measure="12" beat="1.0" duration="0.25" />
+        <note id="t7" sound="Bb4" measure="12" beat="1.0" duration="0.25" />
+        <note id="t4" sound="F4" measure="12" beat="1.0" duration="0.25" />
+        <note id="t9" sound="Eb5" measure="12" beat="1.25" duration="0.25" />
+        <note id="t3" sound="C3" measure="12" beat="1.25" duration="0.25" />
+        <note id="t10" sound="F5" measure="12" beat="1.5" duration="0.25" />
+        <note id="t1" sound="D3" measure="12" beat="1.5" duration="0.25" />
+        <note id="t9" sound="Bb4" measure="12" beat="1.5" duration="0.25" />
+        <note id="t7" sound="F4" measure="12" beat="1.5" duration="0.25" />
+        <note id="t4" sound="D4" measure="12" beat="1.5" duration="0.25" />
+        <note id="t9" sound="Bb4" measure="12" beat="2.5" duration="0.25" />
+        <note id="t3" sound="G3" measure="12" beat="2.5" duration="0.25" />
+        <note id="t8" sound="G4" measure="12" beat="2.5" duration="0.25" />
+        <note id="t4" sound="D4" measure="12" beat="2.5" duration="0.25" />
+        <note id="t10" sound="C5" measure="12" beat="2.75" duration="0.25" />
+        <note id="t2" sound="Gb3" measure="12" beat="2.75" duration="0.25" />
+        <note id="t7" sound="Gb4" measure="12" beat="2.75" duration="0.25" />
+        <note id="t9" sound="D5" measure="12" beat="3.0" duration="0.25" />
+        <note id="t2" sound="F3" measure="12" beat="3.0" duration="0.25" />
+        <note id="t4" sound="F4" measure="12" beat="3.0" duration="0.25" />
+        <note id="t3" sound="D4" measure="12" beat="3.0" duration="0.25" />
+        <note id="t8" sound="Bb4" measure="12" beat="3.0" duration="0.25" />
+        <note id="t10" sound="Eb5" measure="12" beat="3.75" duration="0.25" />
+        <note id="t7" sound="G4" measure="12" beat="3.75" duration="0.25" />
+        <note id="t3" sound="Eb4" measure="12" beat="3.75" duration="0.25" />
+        <note id="t10" sound="C5" measure="12" beat="4.0" duration="0.25" />
+        <note id="t8" sound="A4" measure="12" beat="4.0" duration="0.25" />
+        <note id="t4" sound="F4" measure="12" beat="4.0" duration="0.25" />
+        <note id="t3" sound="Eb4" measure="12" beat="4.0" duration="0.25" />
+        <note id="t9" sound="Bb4" measure="12" beat="4.5" duration="0.25" />
+        <note id="t4" sound="F4" measure="12" beat="4.5" duration="0.25" />
+        <note id="t3" sound="D4" measure="12" beat="4.5" duration="0.25" />
+        <note id="t2" sound="Bb3" measure="12" beat="4.5" duration="0.25" />
+    </music>
+</level>

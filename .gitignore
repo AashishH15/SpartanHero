@@ -1,0 +1,64 @@
+# Prerequisites
+*.d
+
+.idea/
+../.idea
+cmake-build-*
+*.bak_*
+.DS_Store
+html
+rtf
+latex
+*.zip
+__pycache__
+venv
+*.pyc
+../../../../../Downloads/gitignore/__MACOSX
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.pdb
+
+# Secrets and local credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+*.secret
+secrets.*
+credentials.*
+
+
